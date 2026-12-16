@@ -10,7 +10,8 @@ My research centers on **Vision-Language-Action (VLA) models** and **NLP**, spec
 
 ## Education
 
-- **B.S. in Computer Science and Engineering**, [Soongsil University](https://ssu.ac.kr/){:target="_blank" rel="noopener"}, Seoul, South Korea, 2024.03 – 2028.02 (_expected_).
+- **B.S. in Computer Science and Engineering**, Soongsil University, 2024.03 – 2028.02 (_expected_).\\
+  [School of Computer Science and Engineering](https://cse.ssu.ac.kr/){:target="_blank" rel="noopener"}, [Soongsil University](https://ssu.ac.kr/){:target="_blank" rel="noopener"}, Seoul, South Korea.
 
 ## Research Experience
 
