@@ -10,9 +10,9 @@ I am a third-year undergraduate in Computer Science and Engineering at Soongsil 
 
 My long-term goal is to build generalist AI that autonomously interacts with the real world. Toward this goal, I currently focus on three topics:
 
-- **Robustness of Generalist Embodied Policies:** I study robustness, one of the key bottlenecks to deploying generalist embodied policies in the real world. Standardized benchmarks attempt to approximate real-world conditions, yet a gap remains between this approximation and reality. I aim to expose and close this gap by evaluating policies under realistic variations, such as paraphrased instructions.
-- **From Foundation Models to Actions:** AI no longer stops at producing an answer: connected to executable modules such as tools, simulators, and robots, it now acts in real environments and changes their state. I study how to build such action-taking AI, from bridging a model's outputs to executable actions to letting it keep interacting with the environment based on what it observes.
-- **Efficient AI:** Since efficiency is central to bringing AI into real-world use, I am also interested in making models efficient.
+- **Robustness of Generalist Embodied Policies:** Robustness remains a principal barrier to the real-world deployment of generalist embodied policies. Standardized benchmarks are designed to approximate real-world conditions, yet the approximation inevitably leaves a gap. My work seeks to characterize this gap and to narrow it, beginning with the linguistic variability of instructions.
+- **From Foundation Models to Actions:** Contemporary AI systems increasingly act rather than merely respond, as their outputs are coupled with executable modules that alter the state of their environment. I investigate how foundation models can be grounded in such executable action spaces and sustain closed-loop interaction with the environments they operate in.
+- **Efficient AI:** As efficiency ultimately determines whether a model can be deployed in practice, I am also interested in efficient AI.
 
 ## Education
 
