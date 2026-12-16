@@ -80,6 +80,10 @@
       {{ content }}
 
       <br>
+      {% if site.mapmyvisitors_id %}
+      <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?cl=ffffff&w=200&t=tt&d={{ site.mapmyvisitors_id }}&co=272e61"></script>
+      <br>
+      {% endif %}
       {% if site.enable_footnote %}
       <p><small>
         Powered by Jekyll and <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.

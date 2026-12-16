@@ -20,6 +20,9 @@ school_email: verddak@soongsil.ac.kr
 # Profile picture
 avatar: ./images/chanyoung.jpg
 
+# Visitor map (MapMyVisitors). Paste the d= value from your widget code to show it.
+mapmyvisitors_id:
+
 # Footnote "Powered by Jekyll and Minimal Light theme."
 enable_footnote: true
 
