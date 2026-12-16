@@ -34,8 +34,9 @@
         <a href="{{ site.affiliation_link }}" target="_blank" rel="noopener"><autocolor>{{ site.affiliation }}</autocolor></a>
         <br>
         {% endif %}
-        {% if site.email %}
-        <email>{{ site.email }}</email>
+        {% assign shown_email = site.display_email | default: site.email %}
+        {% if shown_email %}
+        <email>{{ shown_email }}</email>
         {% endif %}
 
         <br>

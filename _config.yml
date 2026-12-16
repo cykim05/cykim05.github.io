@@ -4,6 +4,8 @@ position: Undergraduate Student
 affiliation: Human-Centered AI Lab, Chung-Ang University
 affiliation_link: https://sites.google.com/view/cauhai
 email: jkrt0816@gmail.com
+# Address shown as text under the affiliation
+display_email: verddak@soongsil.ac.kr
 
 # SEO
 description: Chanyoung Kim - Undergraduate Researcher in AI
