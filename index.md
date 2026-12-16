@@ -13,7 +13,7 @@ My research centers on **Vision-Language-Action (VLA) models** and **NLP**, aimi
 - **Robustness of Generalist Embodied Policies:** I study whether VLA models reliably follow instructions when the language varies, diagnosing linguistic brittleness such as sensitivity to paraphrased instructions.<br>
   <span style="color: #777;">▸ <strong style="color: inherit;"><em>Related past work:</em></strong></span> [LIBERO-Para](https://cau-hai-lab.github.io/LIBERO-Para/){:target="_blank" rel="noopener"}.
 
-- **Grounding Language in Action:** I study how agents bind natural-language instructions to the objects and actions they actually encounter, so that what a user says turns into the right behavior, even under partial observability.<br>
+- **From Language to Action:** I study how to turn the outputs of language models into executable actions in an environment, so that an instruction reliably becomes the right behavior, e.g., binding paraphrased instructions to the objects an agent actually encounters under partial observability.<br>
   <span style="color: #777;">▸ <strong style="color: inherit;"><em>Related past work:</em></strong></span> [ALFWorld-Para](https://arxiv.org/abs/2611.07599){:target="_blank" rel="noopener"}.
 
 - **Efficient AI:** I regard efficiency as essential to making these models practical and deployable, and work on compressing vision-language models without retraining.<br>
