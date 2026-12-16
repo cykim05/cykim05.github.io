@@ -15,9 +15,9 @@ My research centers on **Vision-Language-Action (VLA) models** and **NLP**, spec
 
 ## Research Experience
 
-- **Undergraduate Researcher**, [Human-Centered AI Lab, Chung-Ang University](https://sites.google.com/view/cauhai){:target="_blank" rel="noopener"}, Feb 2026 – Present.\\
+- **Research Intern**, [Human-Centered AI Lab](https://sites.google.com/view/cauhai){:target="_blank" rel="noopener"}, Chung-Ang University, 2026.02 – Present.\\
   Advised by Prof. Dahuin Jung.
-- **Undergraduate Researcher**, [Human-Centered AI Lab, Soongsil University](https://sites.google.com/view/cauhai){:target="_blank" rel="noopener"}, Jun 2024 – Feb 2026.\\
+- **Research Intern**, [Human-Centered AI Lab](https://sites.google.com/view/cauhai){:target="_blank" rel="noopener"}, Soongsil University, 2024.06 – 2026.02.\\
   Advised by Prof. Dahuin Jung.
 
 {% include publications.html %}
