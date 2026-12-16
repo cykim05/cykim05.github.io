@@ -36,11 +36,10 @@
 
 /* ---- Atlético de Madrid palette ----
    navy  #272E61  (replaces theme navy #043361 / #002D72)
-   red   #CB3524  (replaces theme yellow #fba524 and link blue #39c) */
+   red   #CB3524  (replaces theme yellow #fba524, heading underlines only) */
 :root {
   --atm-navy: #272E61;
   --atm-red: #CB3524;
-  --atm-red-dark: #9E2519;
   --global-theme-color: #272E61;
 }
 
@@ -51,13 +50,6 @@ h1, h2, h3, h4, h5, h6 {
 h2 {
   -webkit-text-decoration-color: var(--atm-red);
   text-decoration-color: var(--atm-red);
-}
-
-a {
-  color: var(--atm-red);
-}
-a:hover {
-  color: var(--atm-red-dark);
 }
 
 .social-icons a {
@@ -72,11 +64,6 @@ header a autocolor {
   background-color: var(--atm-navy);
 }
 
-#pub-filter-selected:checked ~ .publication-filter-label[for="pub-filter-selected"],
-#pub-filter-all:checked ~ .publication-filter-label[for="pub-filter-all"] {
-  background: #fbeceb;
-  color: var(--atm-red);
-}
 .publication-filter-label {
   color: var(--atm-navy);
 }
