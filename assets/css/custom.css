@@ -67,3 +67,7 @@ header a autocolor {
 .publication-filter-label {
   color: var(--atm-navy);
 }
+
+.venue-highlight {
+  color: var(--atm-red);
+}

@@ -11,7 +11,7 @@ international:
 
   - title: "LIBERO-Para: A Diagnostic Benchmark and Metrics for Paraphrase Robustness in VLA Models"
     authors: "<strong>Chanyoung Kim*</strong>, Minwoo Kim*, Minseok Kang, Hyunwoo Kim, Dahuin Jung†"
-    venue: "EMNLP 2026 Main (Oral, top 2.6% of submissions)"
+    venue: "EMNLP 2026 Main <span class=\"venue-highlight\">(Oral, top 2.6% of submissions)</span>"
     venue_bold: true
     venue_short: EMNLP 2026
     image: ./images/LIBERO-Para.png
