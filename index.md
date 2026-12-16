@@ -8,6 +8,10 @@ I am a third-year undergraduate in Computer Science and Engineering at Soongsil 
 
 My research centers on **Vision-Language-Action (VLA) models** and **NLP**, specifically the linguistic robustness of VLA models and multimodal policy learning. More broadly, I aim to advance **human-robot interaction**, with a primary focus on the role of language. I also regard **efficiency** as essential to making these models practical and deployable.
 
+## Education
+
+- **B.S. in Computer Science and Engineering**, [Soongsil University](https://ssu.ac.kr/){:target="_blank" rel="noopener"}, Seoul, South Korea, 2024.03 – 2028.02 (_expected_).
+
 ## Research Experience
 
 - **Undergraduate Researcher**, [Human-Centered AI Lab, Chung-Ang University](https://sites.google.com/view/cauhai){:target="_blank" rel="noopener"}, Feb 2026 – Present.\\
