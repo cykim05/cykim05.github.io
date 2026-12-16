@@ -1,0 +1,27 @@
+/* Site-specific tweaks on top of the Minimal Light theme. */
+
+/* Keep the whole figure visible instead of cropping it to the 270x123 box. */
+.publications ol.bibliography li .teaser {
+  object-fit: contain;
+  background: #fff;
+}
+
+/* Square-crop the profile photo so the circular frame never distorts it. */
+.image.avatar img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.pub-note {
+  color: #ff6b00;
+  font-size: 12px;
+  margin-left: 4px;
+}
+
+/* Fit five social icons on one row in the sidebar. */
+.social-icons {
+  white-space: nowrap;
+}
+.social-icons a {
+  margin-right: 0.3rem;
+}

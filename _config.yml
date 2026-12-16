@@ -1,0 +1,30 @@
+# Basic Information
+title: Chanyoung Kim
+position: Undergraduate Researcher
+affiliation: Human-Centered AI Lab, Chung-Ang University
+affiliation_link: https://sites.google.com/view/cauhai
+email: jkrt0816@gmail.com
+
+# SEO
+description: Chanyoung Kim - Undergraduate Researcher in AI
+url: https://cykim05.github.io
+
+# Links (delete a line to hide its icon)
+google_scholar: https://scholar.google.com/citations?user=gy2wzBwAAAAJ
+github_link: https://github.com/cykim05
+linkedin: https://linkedin.com/in/chanyoung-kim-01277530b
+school_email: verddak@soongsil.ac.kr
+
+# Profile picture
+avatar: ./images/chanyoung.jpg
+
+# Footnote "Powered by Jekyll and Minimal Light theme."
+enable_footnote: true
+
+markdown: kramdown
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE-minimal-light
