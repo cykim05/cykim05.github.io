@@ -33,3 +33,7 @@ My long-term goal is to build generalist AI that autonomously interacts with the
 
 - **[2026]** <strong style="color:#B08D57;">Honorable Mention</strong>, 16th Soongsil Capstone Design Competition
 - **[2024]** <strong style="color:#D4A017;">Gold Prize</strong>, Computer System Basic Design (Capstone), Soongsil University
+
+## Miscellaneous
+
+- I am a devoted supporter of [Atlético de Madrid](https://www.atleticodemadrid.com/){:target="_blank" rel="noopener"}; the accent colors of this page are a small tribute to the club.
