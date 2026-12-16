@@ -1,0 +1,73 @@
+/* Site-specific tweaks on top of the Minimal Light theme. */
+
+/* Keep the whole figure visible instead of cropping it to the 270x123 box. */
+.publications ol.bibliography li .teaser {
+  object-fit: contain;
+  background: #fff;
+}
+
+/* Square-crop the profile photo so the circular frame never distorts it. */
+.image.avatar img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.pub-note {
+  color: #ff6b00;
+  font-size: 12px;
+  margin-left: 4px;
+}
+
+/* Fit five social icons on one row in the sidebar. */
+.social-icons {
+  white-space: nowrap;
+}
+.social-icons a {
+  margin-right: 0.3rem;
+}
+
+/* A little air between research-interest items. */
+.research-interests li {
+  margin-bottom: 0.6em;
+}
+.research-interests li:last-child {
+  margin-bottom: 0;
+}
+
+/* ---- Atlético de Madrid palette ----
+   navy  #272E61  (replaces theme navy #043361 / #002D72)
+   red   #CB3524  (replaces theme yellow #fba524, heading underlines only) */
+:root {
+  --atm-navy: #272E61;
+  --atm-red: #CB3524;
+  --global-theme-color: #272E61;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--atm-navy);
+}
+
+h2 {
+  -webkit-text-decoration-color: var(--atm-red);
+  text-decoration-color: var(--atm-red);
+}
+
+.social-icons a {
+  color: var(--atm-navy) !important;
+}
+
+header a autocolor {
+  color: var(--atm-navy);
+}
+
+.publications ol.bibliography li .abbr abbr {
+  background-color: var(--atm-navy);
+}
+
+.publication-filter-label {
+  color: var(--atm-navy);
+}
+
+.venue-highlight {
+  color: var(--atm-red);
+}
