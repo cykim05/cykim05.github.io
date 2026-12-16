@@ -1,7 +1,7 @@
 international:
   - title: "Binding Paraphrased Instructions to Encountered Objects in sLLM Agents under Partial Observability"
     authors: "<strong>Chanyoung Kim*</strong>, Harim Song*, Byoungchan Ko, Keonyoung Lee, Myungwon Lee, Dahuin Jung"
-    venue: "arXiv preprint, 2026"
+    venue: "arXiv preprint, 2026 (under review)"
     venue_bold: true
     venue_short: arXiv
     image: ./images/ALFWorld-Para.png
