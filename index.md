@@ -6,7 +6,18 @@ layout: homepage
 
 I am a third-year undergraduate in Computer Science and Engineering at Soongsil University, Seoul, South Korea, and I am currently in my second year as a research intern at the [Human-Centered AI Lab](https://sites.google.com/view/cauhai){:target="_blank" rel="noopener"}, Chung-Ang University, advised by [Prof. Dahuin Jung](https://sites.google.com/view/cauhai){:target="_blank" rel="noopener"}. I was fortunate to begin working as a research intern shortly after entering university.
 
-My research centers on **Vision-Language-Action (VLA) models** and **NLP**, specifically the linguistic robustness of VLA models and multimodal policy learning. More broadly, I aim to advance **human-robot interaction**, with a primary focus on the role of language. I also regard **efficiency** as essential to making these models practical and deployable.
+## Research Interests
+
+My research centers on **Vision-Language-Action (VLA) models** and **NLP**, aiming to advance **human-robot interaction** with a primary focus on the role of language. My research focuses on:
+
+- **Robustness of Generalist Embodied Policies:** I study whether VLA models reliably follow instructions when the language varies, diagnosing linguistic brittleness such as sensitivity to paraphrased instructions.<br>
+  <span style="color: #777;">▸ <strong style="color: inherit;"><em>Related past work:</em></strong></span> [LIBERO-Para](https://cau-hai-lab.github.io/LIBERO-Para/){:target="_blank" rel="noopener"}.
+
+- **Grounding Language in Action:** I study how agents bind natural-language instructions to the objects and actions they actually encounter, so that what a user says turns into the right behavior, even under partial observability.<br>
+  <span style="color: #777;">▸ <strong style="color: inherit;"><em>Related past work:</em></strong></span> [ALFWorld-Para](https://arxiv.org/abs/2611.07599){:target="_blank" rel="noopener"}.
+
+- **Efficient AI:** I regard efficiency as essential to making these models practical and deployable, and work on compressing vision-language models without retraining.<br>
+  <span style="color: #777;">▸ <strong style="color: inherit;"><em>Related past work:</em></strong></span> [Prune Once](https://arxiv.org/abs/2608.06901){:target="_blank" rel="noopener"}.
 
 ## Education
 
