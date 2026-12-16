@@ -25,3 +25,11 @@
 .social-icons a {
   margin-right: 0.3rem;
 }
+
+/* A little air between research-interest items. */
+.research-interests li {
+  margin-bottom: 0.6em;
+}
+.research-interests li:last-child {
+  margin-bottom: 0;
+}

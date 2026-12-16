@@ -13,6 +13,7 @@ My long-term goal is to build generalist AI that autonomously interacts with the
 - **Robustness of Generalist Embodied Policies:** Robustness remains a principal barrier to the real-world deployment of generalist embodied policies. Standardized benchmarks are designed to approximate real-world conditions, yet the approximation inevitably leaves a gap. My work seeks to characterize this gap and to narrow it, beginning with the linguistic variability of instructions.
 - **From Foundation Models to Actions:** Contemporary AI systems increasingly act rather than merely respond, as their outputs are coupled with executable modules that alter the state of their environment. I investigate how foundation models can be grounded in such executable action spaces and sustain closed-loop interaction with the environments they operate in.
 - **Efficient AI:** As efficiency ultimately determines whether a model can be deployed in practice, I am also interested in efficient AI.
+{: .research-interests}
 
 ## Education
 
