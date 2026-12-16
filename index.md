@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I am a third-year undergraduate in Computer Science and Engineering at Soongsil University, Seoul, South Korea, and I am currently in my second year as a research intern at the [Human-Centered AI Lab](https://sites.google.com/view/cauhai){:target="_blank" rel="noopener"}, Chung-Ang University, advised by [Prof. Dahuin Jung](https://sites.google.com/view/cauhai){:target="_blank" rel="noopener"}. I was fortunate to begin working as a research intern shortly after entering university.
+I am currently a third-year undergraduate in Computer Science and Engineering at Soongsil University, Seoul, South Korea, and I am in my second year as a research intern at the [Human-Centered AI Lab](https://sites.google.com/view/cauhai){:target="_blank" rel="noopener"}, Chung-Ang University, advised by [Prof. Dahuin Jung](https://sites.google.com/view/cauhai){:target="_blank" rel="noopener"}. I was fortunate to begin working as a research intern shortly after entering university.
 
 ## Research Interests
 
