@@ -12,7 +12,7 @@ My research centers on **Vision-Language-Action (VLA) models** and **NLP**, aimi
 
 - **Robustness of Generalist Embodied Policies:** I study robustness, one of the key bottlenecks to deploying generalist embodied policies in the real world. Standardized benchmarks attempt to approximate real-world conditions, yet a gap remains between this approximation and reality. I aim to expose and close this gap by evaluating policies under realistic variations, such as paraphrased instructions.
 - **From Foundation Models to Actions:** AI no longer stops at producing an answer: connected to executable modules such as tools, simulators, and robots, it now acts in real environments and changes their state. I study how to build such action-taking AI, from bridging a model's outputs to executable actions to letting it keep interacting with the environment based on what it observes.
-- **Efficient AI:** I regard efficiency as essential to making these models practical and deployable, and work on compressing vision-language models without retraining.
+- **Efficient AI:** Since efficiency is central to bringing AI into real-world use, I am also interested in making models efficient.
 
 ## Education
 
