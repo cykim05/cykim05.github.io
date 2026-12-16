@@ -1,6 +1,6 @@
 international:
   - title: "Binding Paraphrased Instructions to Encountered Objects in sLLM Agents under Partial Observability"
-    authors: "<strong>Chanyoung Kim*</strong>, Harim Song*, Byoungchan Ko, Keonyoung Lee, Myungwon Lee, Dahuin Jung"
+    authors: "<strong>Chanyoung Kim*</strong>, Harim Song*, Byoungchan Ko, Keonyoung Lee, Myungwon Lee, Dahuin Jung†"
     venue: "arXiv preprint, 2026 (under review)"
     venue_bold: true
     venue_short: arXiv
@@ -10,7 +10,7 @@ international:
     code: https://github.com/cau-hai-lab/ALFWorld-Para
 
   - title: "LIBERO-Para: A Diagnostic Benchmark and Metrics for Paraphrase Robustness in VLA Models"
-    authors: "<strong>Chanyoung Kim*</strong>, Minwoo Kim*, Minseok Kang, Hyunwoo Kim, Dahuin Jung"
+    authors: "<strong>Chanyoung Kim*</strong>, Minwoo Kim*, Minseok Kang, Hyunwoo Kim, Dahuin Jung†"
     venue: "EMNLP 2026 Main (Oral, top 2.6% of submissions)"
     venue_bold: true
     venue_short: EMNLP 2026
@@ -22,7 +22,7 @@ international:
     notes: "🔥 #3 on HF Daily Papers (26.04.07)"
 
   - title: "Prune Once: Retraining-Free Task-Agnostic Pruning for Vision-Language Models"
-    authors: "Minseok Kang*, Hyunwoo Kim*, <strong>Chanyoung Kim</strong>, Minwoo Kim, Jaekoo Lee, Dahuin Jung"
+    authors: "Minseok Kang*, Hyunwoo Kim*, <strong>Chanyoung Kim</strong>, Minwoo Kim, Jaekoo Lee†, Dahuin Jung†"
     venue: "ECCV 2026"
     venue_bold: true
     venue_short: ECCV 2026
@@ -33,35 +33,35 @@ international:
 
 domestic:
   - title: "Vision-Language-Action 모델의 Pre-Planning LLM 모델에 따른 성능 및 평가 효율"
-    authors: "<strong>Chanyoung Kim</strong>, Dahuin Jung"
+    authors: "<strong>Chanyoung Kim</strong>, Dahuin Jung†"
     venue: "KCC 2025 (Korea Computer Congress), KIISE, Jul 2025"
     venue_short: KCC 2025
     image: ./images/vla_preplanning.png
     link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318449
 
   - title: "강화학습에 기반한 LLM 프롬프트 조정 기법에 대한 최신 연구 동향 분석"
-    authors: "<strong>Chanyoung Kim</strong>, Haneul Pyeon, Byoungchan Ko, Dahuin Jung"
+    authors: "<strong>Chanyoung Kim</strong>, Haneul Pyeon, Byoungchan Ko, Dahuin Jung†"
     venue: "KICS Journal (정보와통신), Vol.42(4), Mar 2025"
     venue_short: KICS Journal
     image: ./images/llm_prompt.png
     link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12120554
 
   - title: "강화학습에 기반한 LLM 프롬프트 조정 기법에 대한 최신 연구 동향 분석"
-    authors: "<strong>Chanyoung Kim</strong>, Haneul Pyeon, Byoungchan Ko, Dahuin Jung"
+    authors: "<strong>Chanyoung Kim</strong>, Haneul Pyeon, Byoungchan Ko, Dahuin Jung†"
     venue: "KICS Fall Conference, Nov 2024"
     venue_short: KICS Fall 2024
     image: ./images/llm_prompt_2.png
     link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12035132
 
   - title: "레이어 별 양자화 오류 최적화 기법 중심 거대 언어 모델에 대한 훈련 후 양자화 최신 기술 분석"
-    authors: "Byoungchan Ko, Hyunoh Kang, <strong>Chanyoung Kim</strong>, Dahuin Jung"
+    authors: "Byoungchan Ko, Hyunoh Kang, <strong>Chanyoung Kim</strong>, Dahuin Jung†"
     venue: "KICS Fall Conference, Nov 2024"
     venue_short: KICS Fall 2024
     image: ./images/llm_quant.png
     link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12035135
 
   - title: "비 순차형 정형 데이터에 대한 자가 지도 학습 기법에 관한 최신 기술 동향 분석"
-    authors: "Haneul Pyeon, <strong>Chanyoung Kim</strong>, Jian Kim, Dahuin Jung"
+    authors: "Haneul Pyeon, <strong>Chanyoung Kim</strong>, Jian Kim, Dahuin Jung†"
     venue: "KICS Fall Conference, Nov 2024"
     venue_short: KICS Fall 2024
     image: ./images/self_supervised_tablenet.png
