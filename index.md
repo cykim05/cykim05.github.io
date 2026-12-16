@@ -8,7 +8,7 @@ I am a third-year undergraduate in Computer Science and Engineering at Soongsil 
 
 ## Research Interests
 
-My research centers on **Vision-Language-Action (VLA) models** and **NLP**, aiming to advance **human-robot interaction** with a primary focus on the role of language. My research focuses on:
+My long-term goal is to build generalist AI that autonomously interacts with the real world. Toward this goal, I currently focus on three topics:
 
 - **Robustness of Generalist Embodied Policies:** I study robustness, one of the key bottlenecks to deploying generalist embodied policies in the real world. Standardized benchmarks attempt to approximate real-world conditions, yet a gap remains between this approximation and reality. I aim to expose and close this gap by evaluating policies under realistic variations, such as paraphrased instructions.
 - **From Foundation Models to Actions:** AI no longer stops at producing an answer: connected to executable modules such as tools, simulators, and robots, it now acts in real environments and changes their state. I study how to build such action-taking AI, from bridging a model's outputs to executable actions to letting it keep interacting with the environment based on what it observes.
