@@ -15,7 +15,7 @@
       <div class="title">{% if title_link %}<a href="{{ title_link }}" target="_blank" rel="noopener">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}</div>
       <div class="author">{{ link.authors }}</div>
       <div class="periodical">{% if link.venue_bold %}<strong>{{ link.venue }}</strong>{% else %}<em>{{ link.venue }}</em>{% endif %}</div>
-    {% if link.paper or link.page or link.code or link.notes %}
+    {% if link.paper or link.page or link.code or link.code_pending or link.notes %}
     <div class="links">
       {% if link.paper %}
       <a href="{{ link.paper }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">Paper</a>
@@ -25,6 +25,8 @@
       {% endif %}
       {% if link.code %}
       <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">Code</a>
+      {% elsif link.code_pending %}
+      <a class="btn btn-sm z-depth-0 btn-pending" role="button" aria-disabled="true" title="Coming soon" style="font-size:12px;">Code (coming soon)</a>
       {% endif %}
       {% if link.notes %}
       <strong class="pub-note">{{ link.notes }}</strong>

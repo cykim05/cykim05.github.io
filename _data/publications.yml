@@ -7,6 +7,7 @@ international:
     image: ./images/SERESA.png
     link: https://openreview.net/forum?id=JBSJpyvmCe
     paper: https://openreview.net/forum?id=JBSJpyvmCe
+    code_pending: true
 
   - title: "Binding Paraphrased Instructions to Encountered Objects in sLLM Agents under Partial Observability"
     authors: "<strong>Chanyoung Kim<sup>*</sup></strong>, Harim Song<sup>*</sup>, Byoungchan Ko, Keonyoung Lee, Myungwon Lee, Dahuin Jung<sup>†</sup>"

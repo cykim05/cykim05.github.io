@@ -78,3 +78,11 @@ header a autocolor {
   line-height: 0;
   margin-left: 1px;
 }
+
+/* Placeholder button for a link that is not out yet. */
+.publications ol.bibliography li .links a.btn-pending,
+.publications ol.bibliography li .links a.btn-pending:hover {
+  color: #999;
+  border-color: #bbb;
+  cursor: default;
+}
