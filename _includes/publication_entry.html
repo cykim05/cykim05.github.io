@@ -26,7 +26,7 @@
       {% if link.code %}
       <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">Code</a>
       {% elsif link.code_pending %}
-      <a class="btn btn-sm z-depth-0 btn-pending" role="button" aria-disabled="true" title="Coming soon" style="font-size:12px;">Code (coming soon)</a>
+      <a class="btn btn-sm z-depth-0" role="button" style="font-size:12px;">Code</a>
       {% endif %}
       {% if link.notes %}
       <strong class="pub-note">{{ link.notes }}</strong>
