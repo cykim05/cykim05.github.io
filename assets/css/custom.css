@@ -71,3 +71,10 @@ header a autocolor {
 .venue-highlight {
   color: var(--atm-red);
 }
+
+/* Compact author markers (* equal contribution, † corresponding). */
+.publications .author sup {
+  font-size: 0.7em;
+  line-height: 0;
+  margin-left: 1px;
+}
