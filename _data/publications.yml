@@ -1,4 +1,11 @@
 international:
+  - title: "SERESA: Selective Recurrence Restriction for State Space Duality Acceleration"
+    authors: "Byoungchan Ko*, Minseok Kang*, Keonyoung Lee, <strong>Chanyoung Kim</strong>, Hyunwoo Kim, Dahuin Jung†"
+    venue: "ICLR 2027"
+    venue_bold: true
+    venue_short: ICLR 2027
+    image: ./images/SERESA.png
+
   - title: "Binding Paraphrased Instructions to Encountered Objects in sLLM Agents under Partial Observability"
     authors: "<strong>Chanyoung Kim*</strong>, Harim Song*, Byoungchan Ko, Keonyoung Lee, Myungwon Lee, Dahuin Jung†"
     venue: "arXiv preprint, 2026 (under review)"
